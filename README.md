@@ -1,23 +1,17 @@
-# SportNest - Sports Facility Booking Platform
+# 🏟️ SportNest — Sports Facility Booking Platform
 
-## Project Overview
+SportNest is a modern full-stack sports facility booking platform where users can explore sports venues, view detailed facility information, and book playgrounds seamlessly through a clean and responsive user interface.
 
-SportNest is a modern sports facility booking platform developed using Next.js and React.js. Users can explore sports facilities, view detailed information, and book available playgrounds through a responsive and user-friendly interface.
-
-The main purpose of this project is to practice and demonstrate the technologies and concepts learned during coursework, including authentication, CRUD operations, private routing, API integration, responsive design, and database management.
+This project was developed to demonstrate modern full-stack development practices including authentication, protected routes, REST APIs, database integration, responsive UI design, and production deployment workflows.
 
 ---
 
 ## Live Website
 
 Client Live Link:
-https://sportnest.vercel.app/
 
-## Deployment
-- Vercel (Frontend)
-- https://sportnest.vercel.app/
-- Render (Backend)
-- https://sportnest-api-01.onrender.com/
+https://sportnest-mdra.vercel.app
+
 ---
 
 ## Main Features
@@ -26,69 +20,81 @@ https://sportnest.vercel.app/
 - Google Authentication
 - Private and Protected Routes
 - Browse Sports Facilities
-- Facility Details Page
+- View Facility Details
+- Add New Facilities
+- Update Existing Facilities
+- Delete Facilities
+
+## 📅 Booking System
 - Book Sports Facilities
 - Manage User Bookings
-- Add New Facilities
-- Manage Existing Facilities
-- Responsive Design for Mobile, Tablet, and Desktop
-- Dark and Light Theme Support
-- Dynamic Data Rendering
-- Loading and Error Handling Pages
-- Modern User Interface Design
+- Dynamic Booking Management
+- Real-time Data Rendering
+
+## 🎨 User Experience
+- Fully Responsive Design
+- Dark & Light Theme
+- Modern UI/UX
+- Loading & Error Handling
+- Toast Notifications
+- Smooth Animations
 
 ---
 
-## Technologies Used
+# 🛠️ Technologies Used
 
-### Frontend
+## Frontend
 - Next.js
 - React.js
-- JavaScript (JSX)
 - Tailwind CSS
+- Framer Motion
+- Axios
+- React Hook Form
 
-### Authentication
+## Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+
+## Authentication
 - Better Auth
 - Google OAuth
 
-### Database
-- MongoDB
-
-### Deployment
-- Vercel
+## Deployment
+- Vercel (Frontend)
+- https://sportnest.vercel.app/
+- Render (Backend)
+- https://sportnest-api-01.onrender.com/
 
 ---
 
-## NPM Packages Used
+# 📦 NPM Packages
 
-| Package Name | Purpose |
-|--------------|---------|
+## Frontend Packages
+
+| Package | Purpose |
+|---|---|
 | next | React Framework |
 | react | Frontend Library |
-| react-dom | DOM Rendering |
-| tailwindcss | CSS Utility Framework |
-| framer-motion | Animation Library |
-| better-auth | Authentication System |
-| react-hook-form | Form Management |
-| axios | API Requests |
+| tailwindcss | Styling Framework |
+| axios | API Communication |
+| better-auth | Authentication |
+| react-hook-form | Form Handling |
+| framer-motion | Animations |
+| react-hot-toast | Notifications |
 | lucide-react | Icons |
-| react-hot-toast | Notification System |
 
 ---
 
 ## Installation Process
 
 ### Clone Repository
-### Client
+
 ```bash
-git clone https://github.com/masudrana-mdra/SportNest-Client
+git clone https://github.com/masudranamdra/SportNest-Client.git
 ```
 
-### Server
-
-```bash
-git clone https://github.com/masudrana-mdra/SportNest-ServerR
-`
 ### Move to Project Folder
 
 ```bash
@@ -123,86 +129,29 @@ GOOGLE_CLIENT_SECRET=
 
 ---
 
-## Project Structure
+# 📁 Project Structure
 
-```bash
-## Project Structure
+## Client Structure
 
 ```bash
 SportNest-Client/
 │
 ├── public/
-│   ├── images/
-│   ├── icons/
-│   └── assets/
-│
 ├── src/
-│   │
 │   ├── app/
-│   │   ├── api/
-│   │   │   └── auth/
-│   │   │       └── [...all]/
-│   │   │           └── route.js
-│   │   │
-│   │   ├── bookings/
-│   │   │   └── page.jsx
-│   │   │
-│   │   ├── facilities/
-│   │   │   ├── page.jsx
-│   │   │   ├── add/
-│   │   │   │   └── page.jsx
-│   │   │   ├── manage/
-│   │   │   │   └── page.jsx
-│   │   │   └── [id]/
-│   │   │       └── page.jsx
-│   │   │
-│   │   ├── login/
-│   │   │   └── page.jsx
-│   │   │
-│   │   ├── register/
-│   │   │   └── page.jsx
-│   │   │
-│   │   ├── loading.jsx
-│   │   ├── error.jsx
-│   │   ├── not-found.jsx
-│   │   ├── layout.jsx
-│   │   └── page.jsx
-│   │
 │   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── Footer.jsx
-│   │   ├── Modal.jsx
-│   │   ├── Spinner.jsx
-│   │   ├── FacilityCard.jsx
-│   │   └── ProtectedRoute.jsx
-│   │
 │   ├── context/
-│   │   ├── AuthContext.js
-│   │   └── ThemeContext.js
-│   │
 │   ├── hooks/
-│   │
 │   ├── lib/
-│   │
 │   ├── services/
-│   │
 │   ├── styles/
-│   │
 │   ├── utils/
-│   │
 │   └── data/
 │
 ├── .env.local
-├── .env.example
-├── .gitignore
-├── jsconfig.json
-├── next.config.js
+├── next.config.mjs
 ├── package.json
-├── package-lock.json
-├── postcss.config.js
-├── tailwind.config.js
 └── README.md
-```
 ```
 
 ---
@@ -230,25 +179,6 @@ masud.dev01@gmail.com
 
 ---
 
-# 🚀 Deployment
-
-## Frontend Deployment
-- Platform: Vercel
-
-## Backend Deployment
-- Platform: Render
-
----
-# 📱 Responsive Design
-
-SportNest is fully optimized for:
-
-- Mobile Devices
-- Tablets
-- Laptops
-- Desktop Screens
-
----
 ## License
 
 This project is created for educational and learning purposes only.
@@ -324,37 +254,59 @@ https://sportnest-mdra.onrender.com
 
 ---
 
-## Installation Process
+# ⚙️ Installation Guide
 
-### Clone Repository
+## Clone Repositories
+
+### Client
 
 ```bash
-git clone https://github.com/masudranamdra/SportNest-Server.git
+git clone https://github.com/masudrana-mdra/SportNest-Client
 ```
 
-### Move to Project Folder
+### Server
 
 ```bash
-cd SportNest-Server
+git clone https://github.com/masudrana-mdra/SportNest-ServerR
 ```
 
-### Install Dependencies
+---
+
+# 🚀 Client Setup
 
 ```bash
+cd SportNest-Client
 npm install
-```
-
-### Run Development Server
-
-```bash
 npm run dev
 ```
 
 ---
 
-## Environment Variables
+# 🚀 Server Setup
 
-Create a `.env` file and add the following variables:
+```bash
+cd SportNest-Server
+npm install
+npm run dev
+```
+
+---
+
+# 🔑 Environment Variables
+
+## Client (.env.local)
+
+```env
+NEXT_PUBLIC_API_URL=
+NEXT_PUBLIC_APP_URL=
+NEXT_PUBLIC_BETTER_AUTH_URL=
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+```
+
+---
+
+## Server (.env)
 
 ```env
 PORT=
@@ -364,23 +316,26 @@ GOOGLE_CLIENT_ID=
 GOOGLE_CLIENT_SECRET=
 BETTER_AUTH_SECRET=
 BETTER_AUTH_URL=
+JWT_SECRET=
 ```
 
 ---
 
-## API Endpoints
+# 🔌 API Endpoints
 
-### Authentication Routes
+## Authentication
 
-```bash
+```http
 POST /api/auth/sign-in
 POST /api/auth/sign-up
 GET  /api/auth/get-session
 ```
 
-### Facility Routes
+---
 
-```bash
+## Facilities
+
+```http
 GET    /api/facilities
 GET    /api/facilities/:id
 POST   /api/facilities
@@ -388,9 +343,11 @@ PUT    /api/facilities/:id
 DELETE /api/facilities/:id
 ```
 
-### Booking Routes
+---
 
-```bash
+## Bookings
+
+```http
 GET    /api/bookings
 POST   /api/bookings
 DELETE /api/bookings/:id
@@ -398,64 +355,59 @@ DELETE /api/bookings/:id
 
 ---
 
-## Project Structure
+# 📱 Responsive Design
 
-```bash
-SportNest-Server/
-│
-├── config/
-│
-├── controllers/
-│
-├── middleware/
-│
-├── models/
-│
-├── routes/
-│
-├── utils/
-│
-├── services/
-│
-├── database/
-│
-├── .env
-├── .env.example
-├── .gitignore
-├── package.json
-├── package-lock.json
-├── server.js
-└── README.md
-```
+SportNest is fully optimized for:
+
+- Mobile Devices
+- Tablets
+- Laptops
+- Desktop Screens
 
 ---
 
-## Security Features
+# 🔒 Security Features
 
-- Protected API Routes
-- Environment Variable Protection
-- Authentication Middleware
-- CORS Security Configuration
-- Cookie-Based Session Handling
+- Protected Routes
+- Secure Authentication
+- Environment Variable Security
+- CORS Protection
+- Cookie-based Session Handling
+- API Validation
+- Error Handling Middleware
 
 ---
 
-## Developer Information
+# 🚀 Deployment
 
-Name: Masud Rana
+## Frontend Deployment
+- Platform: Vercel
 
-GitHub:
-https://github.com/masudranamdra
+## Backend Deployment
+- Platform: Render
 
-Email:
+---
+
+# 👨‍💻 Developer Information
+
+## Masud Rana
+
+### GitHub
+:contentReference[oaicite:2]{index=2}
+
+### Email
 masud.dev01@gmail.com
 
 ---
 
-## License
+# 📄 License
 
-This project is created for educational and learning purposes only.
+This project is developed for educational and learning purposes.
 
+---
 
-## Development Guidelines
-This frontend client is fully production-ready.
+# ⭐ Final Notes
+
+SportNest demonstrates a modern full-stack architecture using Next.js, Express.js, MongoDB, Better Auth, and production deployment workflows through Vercel and Render.
+
+The project is fully responsive, production-ready, and optimized for modern web application standards.
