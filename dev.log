@@ -261,3 +261,16 @@ AggregateError [ECONNREFUSED]:
  GET /facilities/6a0f5b247b69f103cf64d2f4 200 in 167ms
  GET /api/auth/get-session 200 in 116ms
  GET /api/auth/get-session 200 in 127ms
+   Reload env: .env.local
+   Reload env: .env.local
+ ✓ Compiled in 25.7s (1740 modules)
+   Reload env: .env.local
+ ✓ Compiled in 11.6s (1740 modules)
+   Reload env: .env.local
+   Reload env: .env.local
+ ✓ Compiled in 9s (1717 modules)
+   Reload env: .env.local
+ ✓ Compiled in 1004ms (1717 modules)
+   Reload env: .env.local
+ ✓ Compiled in 719ms (1717 modules)
+[?25h
