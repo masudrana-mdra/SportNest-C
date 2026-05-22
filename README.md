@@ -11,9 +11,13 @@ The main purpose of this project is to practice and demonstrate the technologies
 ## Live Website
 
 Client Live Link:
+https://sportnest.vercel.app/
 
-https://sportnest-mdra.vercel.app
-
+## Deployment
+- Vercel (Frontend)
+- https://sportnest.vercel.app/
+- Render (Backend)
+- https://sportnest-api-01.onrender.com/
 ---
 
 ## Main Features
@@ -75,11 +79,16 @@ https://sportnest-mdra.vercel.app
 ## Installation Process
 
 ### Clone Repository
-
+### Client
 ```bash
-git clone https://github.com/masudranamdra/SportNest-Client.git
+git clone https://github.com/masudrana-mdra/SportNest-Client
 ```
 
+### Server
+
+```bash
+git clone https://github.com/masudrana-mdra/SportNest-ServerR
+`
 ### Move to Project Folder
 
 ```bash
@@ -221,6 +230,25 @@ masud.dev01@gmail.com
 
 ---
 
+# 🚀 Deployment
+
+## Frontend Deployment
+- Platform: Vercel
+
+## Backend Deployment
+- Platform: Render
+
+---
+# 📱 Responsive Design
+
+SportNest is fully optimized for:
+
+- Mobile Devices
+- Tablets
+- Laptops
+- Desktop Screens
+
+---
 ## License
 
 This project is created for educational and learning purposes only.
